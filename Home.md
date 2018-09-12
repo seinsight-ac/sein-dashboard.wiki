@@ -1,5 +1,5 @@
 # sein-dashboard的使用指南
 * [關於FB資料]
 * [關於GA資料]
-* [關於Mailchimp資料]
+* [關於Mailchimp資料](https://github.com/seinsight-ac/sein-dashboard/wiki/%E9%97%9C%E6%96%BCMailchimpy%E8%B3%87%E6%96%99)
 * [關於Alexa資料]
