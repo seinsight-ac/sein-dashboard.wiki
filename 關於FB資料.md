@@ -4,7 +4,7 @@
 > 到設定裡的基本資料裡可以看到所需的資料<br>
 > 應用程式編號為`FB_APP_ID`<br>
 > 應用程式密鑰為`FB_SECRET`
-<img src="https://farm2.staticflickr.com/1847/44693602961_c486291731_b.jpg" width="1024" height="264" alt="tempsnip">
+<img src="https://farm2.staticflickr.com/1847/44693602961_c486291731_b.jpg" width="800" height="211" alt="tempsnip">
 
 ### 取得FB TOKEN資料
 到[這裡](https://developers.facebook.com/tools/explorer/)點選取得用戶權杖，取得粉絲專頁的權杖
