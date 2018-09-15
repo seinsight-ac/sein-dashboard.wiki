@@ -1,1 +1,24 @@
-還沒寫
+- [devise](https://github.com/plataformatec/devise)：身分驗證(登入)
+- [rubocop](https://github.com/rubocop-hq/rubocop)：統一程式的code style
+- [rest-client](https://github.com/rest-client/rest-client)：向外部伺服器發出 HTTP Request
+- [omniauth](https://github.com/omniauth/omniauth)：提供第三方驗證的通用框架
+- [omniauth-google-oauth2](https://github.com/zquestz/omniauth-google-oauth2)：提供google登入
+- [google-api-client](https://github.com/googleapis/google-api-ruby-client)：存取google api
+- [koala](https://github.com/arsduo/koala)：協助存取FB api
+- [spreadsheet](https://github.com/zdavatz/spreadsheet)：匯出excel檔案
+- [mechanize](https://github.com/sparklemotion/mechanize)：爬蟲
+- [pry](https://github.com/pry/pry)：幫助DEBUG
+- CSS的各個gem
+  - [animate-rails](https://github.com/camelmasa/animate-rails)
+  - [bootstrap-sass](https://github.com/twbs/bootstrap-sass)
+  - [font-awesome-rails](https://github.com/bokmann/font-awesome-rails)
+  - [jquery-peity-rails](https://github.com/inohiro/jquery-peity-rails)
+  - [jquery-rails](https://github.com/rails/jquery-rails)
+  - [jquery-slimscroll-rails](https://github.com/marcosnogueira/jquery-slimscroll-rails)
+  - [metismenu-rails](https://github.com/lanvige/metismenu-rails)
+  - [pace-rails](https://github.com/arubinofaux/pace-rails)
+- 自動化部屬
+  - [capistrano-passenger](https://github.com/capistrano/passenger)
+  - [capistrano-rails](https://github.com/capistrano/rails)
+- 資料庫
+  - [mysql2](https://github.com/brianmario/mysql2)
