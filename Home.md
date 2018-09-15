@@ -1,4 +1,5 @@
 # sein-dashboard的使用指南
+如有任何問題可以參考以下資料
 * [關於secrets.yml資料](https://github.com/seinsight-ac/sein-dashboard/wiki/%E9%97%9C%E6%96%BCsecrets.yml%E8%B3%87%E6%96%99)
 * [關於database.yml資料](https://github.com/seinsight-ac/sein-dashboard/wiki/%E9%97%9C%E6%96%BCdatabase.yml%E8%B3%87%E6%96%99)
 * [關於FB資料](https://github.com/seinsight-ac/sein-dashboard/wiki/%E9%97%9C%E6%96%BCFB%E8%B3%87%E6%96%99)
