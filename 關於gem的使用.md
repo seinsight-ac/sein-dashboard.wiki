@@ -6,7 +6,7 @@
 - [google-api-client](https://github.com/googleapis/google-api-ruby-client)：存取google api
 - [koala](https://github.com/arsduo/koala)：協助存取FB api
 - [spreadsheet](https://github.com/zdavatz/spreadsheet)：匯出excel檔案
-- [mechanize](https://github.com/sparklemotion/mechanize)：爬蟲
+- [mechanize](https://github.com/sparklemotion/mechanize)：爬蟲 [參考](https://github.com/seinsight-ac/sein-dashboard/wiki/%E9%97%9C%E6%96%BCAlexa%E8%B3%87%E6%96%99)
 - [pry](https://github.com/pry/pry)：幫助DEBUG
 - CSS的各個gem
   - [animate-rails](https://github.com/camelmasa/animate-rails)
