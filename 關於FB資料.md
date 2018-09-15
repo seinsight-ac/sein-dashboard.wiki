@@ -8,6 +8,9 @@
 
 ### 取得FB TOKEN資料
 到[這裡](https://developers.facebook.com/tools/explorer/)點選取得用戶權杖，取得粉絲專頁的權杖
+> 選擇存取權限
+>  - read_insights
+>  - manage_pages
 
 <img src="https://farm2.staticflickr.com/1895/44695296421_917c587734.jpg" width="328" height="166" alt="權杖">
 
