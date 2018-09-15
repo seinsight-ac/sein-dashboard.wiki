@@ -6,11 +6,11 @@ rails secret
 ```
 development:
   secret_key_base: <貼上複製的key>
-  #在這裡添加新的資料
+  # 在這裡添加新的資料
 
 test:
   secret_key_base: <貼上複製的key>
-  #在這裡添加新的資料
+  # 在這裡添加新的資料
 ```
 分別加入以下所需資料
 - FB資料[如何取得](https://github.com/seinsight-ac/sein-dashboard/wiki/%E9%97%9C%E6%96%BCFB%E8%B3%87%E6%96%99)
