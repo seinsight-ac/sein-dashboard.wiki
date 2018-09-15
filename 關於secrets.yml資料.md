@@ -14,8 +14,9 @@ test:
 ```
 分別加入以下所需資料
 - FB資料[如何取得](https://github.com/seinsight-ac/sein-dashboard/wiki/%E9%97%9C%E6%96%BCFB%E8%B3%87%E6%96%99)
-  - `FB_APP_ID: <fb app id的資料>`
-  - `FB_SECRET: <fb secret的資料>`
+  - `FB_APP_ID: <fb app id資料>`
+  - `FB_SECRET: <fb secret資料>`
+  - `FB_TOKEN: <fb token資料>`
 - GA資料[如何取得](https://github.com/seinsight-ac/sein-dashboard/wiki/%E9%97%9C%E6%96%BCGA%E8%B3%87%E6%96%99)
   - `GOOGLE_API_KEY: <google api key資料>`
   - `GOOGLE_API_SECRET: <google api secret資料>`
