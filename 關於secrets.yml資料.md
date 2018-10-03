@@ -20,6 +20,8 @@ test:
 - GA資料[如何取得](https://github.com/seinsight-ac/sein-dashboard/wiki/%E9%97%9C%E6%96%BCGA%E8%B3%87%E6%96%99)
   - `GOOGLE_API_KEY: <google api key資料>`
   - `GOOGLE_API_SECRET: <google api secret資料>`
+  - `GOOGLE_REFRESH_TOKEN: <google fresh token資料>`
+- recaptcha資料[如何取得](https://github.com/seinsight-ac/sein-dashboard/wiki/recapture)
 - Mailchimp資料[如何取得](https://github.com/seinsight-ac/sein-dashboard/wiki/%E9%97%9C%E6%96%BCMailchimpy%E8%B3%87%E6%96%99)
   - `MAILCHIMP_URL: https://<你的編號>.api.mailchimp.com/3.0/`
   - `MAILCHIMP_KEY: <mailchimp key資料>`
